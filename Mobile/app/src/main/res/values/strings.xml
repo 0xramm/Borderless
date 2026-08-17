@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Borderless Sender</string>
+    <string name="accessibility_service_description">Lets Borderless\'s switch hotkey and PC-mode keyboard forwarding keep working while another app is open on your phone.</string>
+</resources>

@@ -1,0 +1,8 @@
+# .NET (PC/BorderlessReceiver)
+bin/
+obj/
+
+# OS/editor junk
+.DS_Store
+.vs/
+*.user
